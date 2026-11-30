@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novak Benjamin | Robotics Portfolio</title>
+  <meta name="description" content="Portfolio of Novak Benjamin, first-year Robotics and Automation student at Lovely Professional University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="nav">
+    <a class="brand" href="#top">Novak Benjamin</a>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <div class="hero">
+      <svg class="hero-art" viewBox="0 0 300 240" role="img" aria-label="Circuit board line drawing">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <rect x="110" y="80" width="80" height="80" rx="6"/>
+          <rect class="chip-core" x="128" y="98" width="44" height="44" rx="3" stroke="var(--accent)"/>
+          <path d="M120 80V50H60M140 80V30H90M160 80V40H230M180 80V60H250"/>
+          <path d="M120 160v30H70M140 160v50H110M160 160v40h70M180 160v20h60"/>
+          <path d="M110 100H70V70M110 120H40M110 140H80v40M190 105h40v30M190 125h60M190 145h30v25"/>
+        </g>
+        <g class="pulses" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path pathLength="100" style="--t:0s"    d="M120 80V50H60"/>
+          <path pathLength="100" style="--t:.9s"   d="M160 80V40H230"/>
+          <path pathLength="100" style="--t:1.7s"  d="M140 160v50H110"/>
+          <path pathLength="100" style="--t:.4s"   d="M180 160v20h60"/>
+          <path pathLength="100" style="--t:1.3s"  d="M40 120H110"/>
+          <path pathLength="100" style="--t:2.2s"  d="M250 125H190"/>
+        </g>
+        <g class="pads" fill="var(--accent)">
+          <circle cx="60" cy="50" r="4"/><circle cx="90" cy="30" r="4"/><circle cx="230" cy="40" r="4"/>
+          <circle cx="250" cy="60" r="4"/><circle cx="70" cy="190" r="4"/><circle cx="110" cy="210" r="4"/>
+          <circle cx="230" cy="200" r="4"/><circle cx="240" cy="180" r="4"/>
+        </g>
+        <g fill="currentColor"><circle cx="70" cy="70" r="3"/><circle cx="40" cy="120" r="3"/><circle cx="80" cy="180" r="3"/><circle cx="230" cy="135" r="3"/><circle cx="250" cy="125" r="3"/><circle cx="220" cy="170" r="3"/></g>
+      </svg>
+      <p class="eyebrow">[ Portfolio ] &nbsp;2026</p>
+      <h1>Novak Benjamin</h1>
+      <p class="sub">Robotics &amp; Automation · 1st year · Lovely Professional University</p>
+      <p class="lead">I am learning to build robots that sense, think and move, one project at a time.</p>
+      <div class="btns">
+        <a class="btn solid" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="block about">
+      <div class="sec-head">
+        <p class="sec-tag"><b>[ 01 ]</b> &nbsp;Who I am</p>
+        <h2>About me</h2>
+      </div>
+      <dl class="rows">
+        <div class="row"><dt>Studying</dt><dd class="val"><p>First-year B.Tech in Robotics and Automation at Lovely Professional University.</p></dd></div>
+        <div class="row"><dt>School</dt><dd class="val"><p>Bharatiya Vidya Bhavan's Vidya Mandir, Kerala.</p></dd></div>
+        <div class="row"><dt>Co-curricular activities</dt><dd class="val"><ul>
+          <li>Two-time winners in a row of the CBSE South Zone II Handball Championship, with my school team.</li>
+          <li>Second runner-up at the CBSE National Handball Championship, with my school team.</li>
+        </ul></dd></div>
+        <div class="row"><dt>Story so far</dt><dd class="val"><p>My hackathon project, medRover, was my first real build. Since then I have been working towards my own robot with an ESP32, and I am learning computer vision with OpenCV.</p></dd></div>
+        <div class="row"><dt>Learning now</dt><dd class="val"><p>Python, C and OpenCV.</p></dd></div>
+        <div class="row"><dt>Goal</dt><dd class="val"><p>To be placed at a robotics or AI company, doing internships along the way.</p></dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="block">
+      <div class="sec-head">
+        <p class="sec-tag"><b>[ 02 ]</b> &nbsp;Things I have built</p>
+        <h2>Projects</h2>
+        <p class="sec-sub">What each one is, what I did, and what comes next.</p>
+      </div>
+
+      <!-- ===== PROJECT 1 ===== -->
+      <article class="project">
+        <div class="p-head">
+          <h3>medRover</h3>
+          <span class="status finished">Finished</span>
+          <span class="tags">Python · HTML · CSS · Java · Raspberry Pi</span>
+        </div>
+        <div class="p-write">
+          <p>medRover is a robot that delivers medicines inside a hospital, taking them to patients or nurse stations. It waits at its charging station until it is given a delivery order.</p>
+          <p>On a delivery, it carries the medicines to the destination, using a camera to detect objects and people in its way. A Raspberry Pi is used to run the robot. After the delivery, it returns to the charging station.</p>
+          <p>I worked on medRover at <b>Gear Up: Smart India Hackathon 2026</b>, where I wrote the backend code, a test website to try out the system, and the project README.</p>
+          <figure class="fig">
+          <svg viewBox="0 0 640 130" role="img" aria-label="Animation: medRover leaves the charging station, delivers, and returns">
+            <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="20" y="35" width="120" height="60" rx="8"/>
+              <path d="M85 48l-10 18h10l-6 18 16-24H85l6-12z" stroke="var(--accent)"/>
+              <rect x="500" y="35" width="120" height="60" rx="8"/>
+              <path d="M560 52v26M547 65h26" stroke="var(--accent)"/>
+              <path class="flow-out" d="M150 55H480" stroke="var(--accent)" stroke-dasharray="6 6"/>
+              <path d="M480 49l10 6-10 6" stroke="var(--accent)"/>
+              <path class="flow-back" d="M490 78H160" stroke-dasharray="6 6"/>
+              <path d="M160 72l-10 6 10 6"/>
+            </g>
+            <circle class="rover rover-out" cx="150" cy="55" r="5" fill="var(--accent)"/>
+            <circle class="rover rover-back" cx="490" cy="78" r="5" fill="currentColor"/>
+            <g fill="currentColor" font-size="12" text-anchor="middle">
+              <text x="80" y="115">Charging station</text>
+              <text x="560" y="115">Patient / nurse station</text>
+              <text x="320" y="46" fill="var(--accent)">delivery order</text>
+              <text x="320" y="100">returns after delivery</text>
+            </g>
+          </svg>
+        </figure>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 2 ===== -->
+      <article class="project">
+        <div class="p-head">
+          <h3>Self-Balancing Robot</h3>
+          <span class="status">Ongoing</span>
+          <span class="tags">ESP32 · MPU6050 · PID control · C</span>
+        </div>
+        <dl class="rows">
+          <div class="row"><dt>Overview</dt><dd class="val"><p>A two-wheeled robot that keeps itself upright, like an upside-down pendulum. When it starts to fall forward, the wheels drive forward under it to catch it.</p></dd></div>
+          <div class="row"><dt>How it works</dt><dd class="val"><ol>
+            <li>The <b>MPU6050</b> measures how far the robot is tilted and how fast it is tipping.</li>
+            <li>The <b>ESP32</b> reads that data many times a second and works out the tilt angle.</li>
+            <li>A <b>PID controller</b> turns the error from "upright" into a motor command.</li>
+            <li>The <b>motors</b> move the wheels to push the robot back under its own weight.</li>
+          </ol>
+          <figure class="fig fig-small">
+            <svg viewBox="0 0 260 190" role="img" aria-label="Animation: a two-wheeled robot wobbles, then balances upright">
+              <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 170H250"/>
+                <path d="M130 156V20" stroke-dasharray="5 5"/>
+              </g>
+              <g class="bal-move" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="130" cy="140" r="16"/>
+                <path d="M130 140l11 0" />
+                <g class="bal-body">
+                  <rect x="116" y="38" width="28" height="86" rx="5" stroke="var(--accent)"/>
+                  <path d="M122 52h16M122 62h16"/>
+                </g>
+              </g>
+              <g fill="currentColor" font-size="12">
+                <text x="140" y="16">upright</text>
+                <text x="130" y="186" text-anchor="middle">wheels drive towards the tilt</text>
+              </g>
+            </svg>
+          </figure></dd></div>
+          <div class="row"><dt>Parts</dt><dd class="val"><p>ESP32, MPU6050 sensor, gear motors, L298N motor driver, battery</p></dd></div>
+          <div class="row"><dt>Where I am</dt><dd class="val"><p>I have taken care of the hardware and the design of the robot.</p></dd></div>
+          <div class="row"><dt>Next steps</dt><dd class="val"><ul>
+            <li>Read and filter the MPU6050 angle on the ESP32.</li>
+            <li>Drive the motors from the ESP32 and test them.</li>
+            <li>Tune the PID values until the robot stands on its own.</li>
+          </ul></dd></div>
+        </dl>
+      </article>
+
+      <!-- ===== PROJECT 3 ===== -->
+      <article class="project">
+        <div class="p-head">
+          <h3>Computer Vision Project</h3>
+          <span class="status">Planned</span>
+          <span class="tags">Python · OpenCV</span>
+        </div>
+        <dl class="rows">
+          <div class="row"><dt>Overview</dt><dd class="val"><p>A program that uses a webcam to find objects in real time, a first step in teaching a machine to perceive its surroundings.</p></dd></div>
+          <div class="row"><dt>Plan</dt><dd class="val"><ol>
+            <li>Learn the OpenCV basics: opening the webcam and reading frames.</li>
+            <li>Process images: colour, edges and shapes.</li>
+            <li>Detect and label a few simple objects live on screen.</li>
+          </ol>
+          <figure class="fig fig-small">
+            <svg viewBox="0 0 260 170" role="img" aria-label="Animation: a box follows a moving object in the camera frame">
+              <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="10" y="10" width="240" height="150" rx="8"/>
+                <g class="cv-object">
+                  <circle cx="130" cy="95" r="26"/>
+                  <path d="M104 121h52"/>
+                </g>
+                <g class="cv-box">
+                  <rect x="88" y="60" width="84" height="74" rx="3" stroke="var(--accent)"/>
+                  <rect x="88" y="42" width="52" height="18" rx="3" fill="var(--accent)" stroke="none"/>
+                  <text x="114" y="55" font-size="11" text-anchor="middle" fill="var(--bg)" stroke="none">object</text>
+                </g>
+              </g>
+              <text x="20" y="30" font-size="11" fill="currentColor">camera frame</text>
+            </svg>
+          </figure></dd></div>
+          <div class="row"><dt>Why I am building it</dt><dd class="val"><p>Robots need to see what is around them. This project connects my Python learning to the perception side of robotics.</p></dd></div>
+        </dl>
+      </article>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="block">
+      <div class="sec-head">
+        <p class="sec-tag"><b>[ 03 ]</b> &nbsp;What I use now</p>
+        <h2>Skills</h2>
+      </div>
+      <dl class="rows">
+        <div class="row"><dt>Languages</dt><dd class="val">Python · C <small>(learning)</small> · HTML and CSS <small>(basics)</small></dd></div>
+        <div class="row"><dt>Libraries</dt><dd class="val">OpenCV <small>(learning)</small></dd></div>
+        <div class="row"><dt>Hardware</dt><dd class="val">ESP32 · MPU6050 sensor</dd></div>
+        <div class="row"><dt>Areas</dt><dd class="val">Robotics and automation</dd></div>
+      </dl>
+
+      <h3 class="sub-h">What I will learn next</h3>
+      <p class="sub-note">My roadmap, with the years I plan to pick each skill up.</p>
+      <dl class="rows">
+        <div class="row"><dt>Now to 2028</dt><dd class="val"><ul>
+          <li>Solidify <b>C++</b>.</li>
+          <li>Move to <b>Ubuntu Linux</b>.</li>
+          <li>Move from Arduino and ESP32 sketches to <b>ROS 2</b> on a Raspberry Pi or Jetson Nano.</li>
+        </ul></dd></div>
+        <div class="row"><dt>2028 to 2029</dt><dd class="val"><ul>
+          <li>Build an autonomous mobile robot using <b>LiDAR</b>, <b>SLAM</b> and <b>Nav2</b>, tested in <b>Gazebo</b> and <b>Isaac Sim</b>.</li>
+          <li>Learn <b>PyTorch</b> for vision-based tasks.</li>
+        </ul></dd></div>
+        <div class="row"><dt>2029 to 2030</dt><dd class="val"><ul>
+          <li>Specialise in one deep track: <b>Edge AI</b>, <b>Controls</b> or <b>Sim-to-Real</b>.</li>
+          <li>Contribute to open-source <b>ROS 2</b> packages.</li>
+          <li>Target summer internships.</li>
+        </ul></dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="block contact">
+      <div class="sec-head">
+        <p class="sec-tag"><b>[ 04 ]</b> &nbsp;Say hello</p>
+        <h2>Let's build something</h2>
+      </div>
+      <dl class="rows">
+        <div class="row"><dt>Email</dt><dd class="val"><a href="mailto:novakbenjamin44@gmail.com">novakbenjamin44@gmail.com</a></dd></div>
+        <div class="row"><dt>GitHub</dt><dd class="val"><a href="https://github.com/44kavon" target="_blank" rel="noopener">github.com/44kavon</a></dd></div>
+        <div class="row"><dt>LinkedIn</dt><dd class="val"><a href="https://www.linkedin.com/in/novak-benjamin-601547432" target="_blank" rel="noopener">linkedin.com/in/novak-benjamin-601547432</a></dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer>&copy; 2026 Novak Benjamin</footer>
+</div>
+
+<script>
+/* Scroll reveal: fades and slides text in as it comes into view */
+(function () {
+  var items = document.querySelectorAll(".sec-head, .rows .row, .p-head, .p-write, .fig, .btns");
+  items.forEach(function (el) {
+    el.classList.add("reveal");
+    var siblings = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+    el.style.setProperty("--d", Math.min(siblings, 6) * 0.06 + "s");
+  });
+  var show = function (el) { el.classList.add("in"); };
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    items.forEach(show); return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: "0px 0px -5% 0px" });
+  items.forEach(function (el) { io.observe(el); });
+  /* Safety net: never leave anything hidden */
+  setTimeout(function () { items.forEach(show); }, 4000);
+})();
+</script>
+</body>
+</html>
